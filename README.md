@@ -192,7 +192,7 @@ The following screenshot shows the application accessed through the Application 
 
 It displays the application server hostname, successful database connectivity, and data retrieved from the MySQL database.
 
-![AWS Three-Tier Application running through ALB](screenshots/alb-application.png)
+![AWS Three-Tier Application](alb-application.png)
 
 ## Load Balancing and Failover Testing
 
